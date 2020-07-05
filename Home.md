@@ -1,1 +1,32 @@
-Welcome to the Booster-SERVER wiki!
+**API 명세서**
+
+BASE URL : {EIP}:3000
+
+* 로그인
+  * [[POST] ID 중복 확인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPOST%5D-ID-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8_%EB%AA%85%ED%9D%AC)
+  * [[POST] 회원가입 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%AA%85%ED%9D%AC)
+  * [[POST] 로그인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EB%AA%85%ED%9D%AC)
+
+* 홈
+  * [[GET] 주문 현황 요약 정보 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EC%9A%94%EC%95%BD-%EC%A0%95%EB%B3%B4_%EB%AA%85%ED%9D%AC)
+
+* 매장
+  * [[GET] 매장 리스트 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EB%A7%A4%EC%9E%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80)
+  * [[GET] 대학교 리스트 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EB%8C%80%ED%95%99%EA%B5%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80)
+  * [[GET] 매장 상세 페이지 - 다은]()
+  * [[POST] 즐겨찾기 등록 - 다은]()
+
+* 주문
+  * [[POST] 매장, 파일 등록 - 다은]()
+  * [[PUT] 옵션 선택 등록 - 다은]()
+  * [[GET] 실시간 가격 정보 - 다은]()
+  * [[GET] 최근 주문 옵션 정보 - 다은]()
+  * [[GET] 대기하기 리스트 - 다은]()
+  * [[GET] 결제 진행 화면(엔진 계산) - 다은]()
+  * [[PUT] 주문 요청사항 등록 - 다은]()
+  * [[PUT] 픽업시간 등록 - 다은]()
+
+
+* 주문현황
+
+* 마이페이지
