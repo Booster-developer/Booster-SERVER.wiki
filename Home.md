@@ -28,5 +28,7 @@ BASE URL : {EIP}:3000
 
 
 * 주문현황
+  * [[GET] 주문 현황 리스트 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
+  * [[DELETE] 주문 취소 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BDELETE%5D-%EC%A3%BC%EB%AC%B8-%EC%B7%A8%EC%86%8C_%EB%AA%85%ED%9D%AC)
 
 * 마이페이지
