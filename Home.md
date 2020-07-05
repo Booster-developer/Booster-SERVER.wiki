@@ -1,4 +1,4 @@
-## API docs
+**API docs**
 
 BASE URL : {EIP}:3000
 
