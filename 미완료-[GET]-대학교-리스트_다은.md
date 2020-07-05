@@ -29,6 +29,7 @@
     "success": false,
     "message": "대학교 리스트 가져오기 실패"
 }
+```
 
 #### INTERNAL SERVER ERROR
 
