@@ -3,6 +3,7 @@
 BASE URL : {EIP}:3000
 
 * 로그인
+  * [[POST] 회원가입 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%AA%85%ED%9D%AC)
  
 * 홈
 
@@ -13,15 +14,6 @@ BASE URL : {EIP}:3000
   * [[POST] 즐겨찾기 등록 - 다은]()
 
 * 주문
-  * [[POST] 매장, 파일 등록 - 다은]()
-  * [[PUT] 옵션 선택 등록 - 다은]()
-  * [[GET] 실시간 가격 정보 - 다은]()
-  * [[GET] 최근 주문 옵션 정보 - 다은]()
-  * [[GET] 대기하기 리스트 - 다은]()
-  * [[GET] 결제 진행 화면(엔진 계산) - 다은]()
-  * [[PUT] 주문 요청사항 등록 - 다은]()
-  * [[PUT] 픽업시간 등록 - 다은]()
-
 
 * 주문현황
 
