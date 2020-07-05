@@ -16,6 +16,11 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 
 ### 응답 바디
 
+| 변수명     | 설명                | 타입   | 비고           |
+| ---------- | ------------------- | ------ | -------------- |
+| home_state | 홈 상태             | String |                |
+| summary    | 주문 현황 요약 정보 | IntArray    | [접수,진행,완료] 순서 |
+
 #### 성공
 
 ```json
@@ -24,7 +29,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
     "success": true,
     "message": "주문 현황 요약 정보 조회 성공",
     "data" : {
-        "homeState" : "접수",
+        "home_state" : "접수",
         "summary" : [
             3,
             0,
