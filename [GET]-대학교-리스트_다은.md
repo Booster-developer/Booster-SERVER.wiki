@@ -16,13 +16,19 @@
     "message": "대학교 리스트 가져오기 성공",
     "data": [
         {
-            "univ_name": "숭실대학교"
+            "univ_name": "숭실대학교",
+            "univ_address": "서울시 동작구 어딘가",
+            "univ_line": 7
         },
         {
-            "univ_name": "중앙대학교"
+            "univ_name": "중앙대학교",
+            "univ_address": "서울시 동작구 어딘가",
+            "univ_line": 9
         },
         {
-            "univ_name": "서울대학교"
+            "univ_name": "서울대학교",
+            "univ_address": "서울시 관악구 어딘가",
+            "univ_line": 2
         }
     ]
 }
