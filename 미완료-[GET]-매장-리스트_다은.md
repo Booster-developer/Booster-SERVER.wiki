@@ -23,10 +23,10 @@
 | store_open | 매장 활성 유무   | Boolean | 0: 비활성(미운영) 매장, 1: 활성(운영) 매장     |
 | store_image | 매장 이미지   | String |      |
 | store_location | 매장 위치   | String |      |
-| price_color_true | 컬러 가격   | Int |      |
-| price_color_false | 흑백 가격   | Int |      |
-| price_sided_double | 양면 가격   | Int |      |
-| price_sided_single | 단면 가격   | Int |      |
+| price_color_double | 컬러 양면 가격   | Int |      |
+| price_color_single | 컬러 단면 가격   | Int |      |
+| price_gray_double | 흑백 양면 가격   | Int |      |
+| price_gray_single | 흑백 단면 가격   | Int |      |
 
 
 #### 성공 
@@ -44,10 +44,10 @@
         "store_open" : 1,
         "store_image" : "fdjnvkndskvnldskmlsmclmalskmcds.jpg",
         "store_location" : "숭실대입구역 4번 출구에서 328m",
-        "price_color_true": 50,
-        "price_color_false": 30,
-        "price_sided_double": 50,
-        "price_sided_single": 40
+        "price_color_double": 50,
+        "price_color_single": 30,
+        "price_gray_double": 50,
+        "price_gray_single": 40
       },
       {
         "store_idx": 3,
@@ -56,10 +56,10 @@
         "store_open" : 1,
         "store_image" : "fdjnvkndskvnldskmlsmclmalskmcds.jpg",
         "store_location" : "숭실대입구역 4번 출구에서 328m",
-        "price_color_true": 50,
-        "price_color_false": 30,
-        "price_sided_double": 50,
-        "price_sided_single": 40
+        "price_color_double": 50,
+        "price_color_single": 30,
+        "price_gray_double": 50,
+        "price_gray_single": 40
       },
       {
         "store_idx": 4,
@@ -68,10 +68,10 @@
         "store_open" : 0,
         "store_image" : "fdjnvkndskvnldskmlsmclmalskmcds.jpg",
         "store_location" : "숭실대입구역 4번 출구에서 328m",
-        "price_color_true": 50,
-        "price_color_false": 30,
-        "price_sided_double": 50,
-        "price_sided_single": 40
+        "price_color_double": 50,
+        "price_color_single": 30,
+        "price_gray_double": 50,
+        "price_gray_single": 40
       },
       {
         "store_idx": 5,
@@ -80,10 +80,10 @@
         "store_open" : 0,
         "store_image" : "fdjnvkndskvnldskmlsmclmalskmcds.jpg",
         "store_location" : "숭실대입구역 4번 출구에서 328m",
-        "price_color_true": 50,
-        "price_color_false": 30,
-        "price_sided_double": 50,
-        "price_sided_single": 40
+        "price_color_double": 50,
+        "price_color_single": 30,
+        "price_gray_double": 50,
+        "price_gray_single": 40
       }
     ]
 }
