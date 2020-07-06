@@ -26,7 +26,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
   | 변수명      | 설명      | 타입   | 비고 |
   | ----------- | --------- | ------ | ---- |
   | order_idx   | 주문번호  | Int    |      |
-  | store_name  | 매장명    | String |      |
+  | order_store_name  | 매장명    | String |      |
   | order_time  | 주문 일시 | String |      |
   | order_title | 주문 내역 | String |      |
   | order_state | 주문 현황 | String |      |
@@ -45,21 +45,21 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
         "order_list" : [
             {
                 "order_idx" : 121,
-                "store_name" : "복사왕 김제본",
+                "order_store_name" : "복사왕 김제본",
                 "order_time" : "2020.07.18 07:32",
                 "order_title" : "데이터 분석.pdf 외 2건",
                 "order_state" : "접수"
             },
             {
                 "order_idx" : 120,
-                "store_name" : "혜성복사",
+                "order_store_name" : "혜성복사",
                 "order_time" : "2020.07.17 18:58",
                 "order_title" : "기획경선포폴(최수종).pdf",
                 "order_state" : "인쇄중"
             },
             {
                 "order_idx" : 119,
-                "store_name" : "숭실복사",
+                "order_store_name" : "숭실복사",
                 "order_time" : "2020.07.16 07:09",
                 "order_title" : "부스터사랑해.pdf 외 2건",
                 "order_state" : "완료"
