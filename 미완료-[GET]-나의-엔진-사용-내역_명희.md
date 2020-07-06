@@ -1,0 +1,86 @@
+## 엔진 사용 내역
+
+| 메소드 | 경로           |
+| ------ | -------------- |
+| GET    | /mypage/engine |
+
+
+
+### 요청 헤더
+
+```json
+token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
+```
+
+
+
+### 응답 바디
+
+| 변수명       | 설명           | 타입    | 비고 |
+| ------------ | -------------- | ------- | ---- |
+| engine_point | 현재 내 엔진   | Int     |      |
+| engine_list  | 엔진 사용 내역 | engines |      |
+
+- engine_list
+
+  | 변수명            | 설명           | 타입    | 비고                  |
+  | ----------------- | -------------- | ------- | --------------------- |
+  | engine_sign       | 사용/충전 여부 | Boolean | 0: 사용(-), 1:충전(+) |
+  | engine_cost       | 사용/충전 엔진 금액 | Int     |                       |
+  | engine_time       | 사용 날짜      | String  |                       |
+  | engine_store_name | 내역(매장명)   | String  |                       |
+
+#### 성공
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "픽업 처리 성공",
+    "data" : {
+        "engine_point" : 800,
+        "engine_list" : [
+            {
+                "engine_sign" : 0,
+            	"engine_cost" : 500,
+                "engine_time" : "2020.05.28 16:57",
+                "engine_store_name" : "복사왕 김제본"
+            },
+            {
+                "engine_sign" : 0,
+            	"engine_cost" : 1700,
+                "engine_time" : "2020.05.28 16:57",
+                "engine_store_name" : "혜성복사"
+            },
+            {
+                "engine_sign" : 1,
+            	"engine_cost" : 3000,
+                "engine_time" : "2020.05.28 16:57",
+                "engine_store_name" : "엔진 충전"
+            }
+        ]
+    }
+}
+```
+
+#### 실패 - 유효하지 않은 token일 경우
+
+```json
+{
+    "status": 403,
+    "success": false,
+    "message": "유효하지 않은 token 입니다."
+}
+```
+
+#### INTERNAL SERVER ERROR
+
+```json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 에러"
+}
+```
+
+------
