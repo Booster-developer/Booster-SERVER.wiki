@@ -3,8 +3,8 @@
 BASE URL : {EIP}:3000
 
 * 로그인
-  * [[POST] ID 중복 확인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPOST%5D-ID-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8_%EB%AA%85%ED%9D%AC)
-  * [[POST] 회원가입 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%AA%85%ED%9D%AC)
+  * [[POST] ID 중복 확인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-ID-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8_%EB%AA%85%ED%9D%AC)
+  * [[POST] 회원가입 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%AA%85%ED%9D%AC)
   * [[POST] 로그인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EB%AA%85%ED%9D%AC)
 
 * 홈
