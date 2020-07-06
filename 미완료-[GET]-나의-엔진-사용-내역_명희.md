@@ -28,7 +28,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
   | engine_sign       | 사용/충전 여부 | Boolean | 0: 사용(-), 1:충전(+) |
   | engine_cost       | 사용/충전 엔진 금액 | Int     |                       |
   | engine_time       | 사용 날짜      | String  |                       |
-  | engine_store_name | 내역(매장명)   | String  |                       |
+  | engine_history | 내역   | String  |                       |
 
 #### 성공
 
