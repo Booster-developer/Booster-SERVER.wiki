@@ -17,7 +17,7 @@ BASE URL : {EIP}:3000
   * [[POST] 즐겨찾기 등록 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0-%EB%93%B1%EB%A1%9D_%EB%8B%A4%EC%9D%80)
 
 * 주문
-  * [[POST] 매장, 파일 등록 - 다은]()
+  * [[POST] 매장, 파일 등록 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EB%A7%A4%EC%9E%A5,-%ED%8C%8C%EC%9D%BC-%EC%A0%95%EB%B3%B4-%EC%A3%BC%EB%AC%B8_%EB%8B%A4%EC%9D%80)
   * [[PUT] 옵션 선택 등록 - 다은]()
   * [[GET] 실시간 가격 정보 - 다은]()
   * [[GET] 최근 주문 옵션 정보 - 다은]()
