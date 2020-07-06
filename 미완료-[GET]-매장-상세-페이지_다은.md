@@ -41,7 +41,20 @@
     "success": true,
     "message": "매장 상세 페이지 가져오기 성공",
     "data": {
-
+        "store_image": "ndcklsmlcmsldmclsmlvfv.jpg",
+        "store_name": "복사왕 김제본",
+        "store_address": "서울시 동작구",
+        "store_location": "7번출구 200m",
+        "store_time_weekdays": "08:00-22:00",
+        "store_time_saturday": "토요일 휴무",
+        "store_time_sunday": "08:00~20:00",
+        "store_phone_number": "02-123-4566",
+        "price_color_double": 50,
+        "price_color_single": 30,
+        "price_gray_double": 40,
+        "price_gray_single": 50,
+        "univ_line": 7,
+        "store_favorite": 1
     }
 }
 ```
