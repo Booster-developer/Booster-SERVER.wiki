@@ -11,7 +11,7 @@
 | key             | 설명            | 타입   | 비고 |
 | --------------- | --------------- | ------ | ---- |
 | user_name       | user의 이름     | String |      |
-| user_university | user의 대학교   | String |      |
+| user_university | user의 대학교 인덱스| Int |      |
 | user_id         | user의 아이디   | String |      |
 | user_pw         | user의 비밀번호 | String |      |
 
@@ -22,7 +22,7 @@
 ```json
 {
     "user_name" : "천부릉",
-    "user_university" : "부스터대학교",
+    "user_university" : 1,
     "user_id" : "bureung00",
     "user_pw" : "1234"
 }
