@@ -18,7 +18,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 
 | 변수명        | 설명      | 타입   | 비고 |
 | ------------- | --------- | ------ | ---- |
-| notice_number | 주문 번호 | Int    |      |
+| notice_idx | 주문 번호 | Int    |      |
 | notice_time   | 주문 일시 | String |      |
 
 #### 성공
@@ -30,15 +30,15 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
     "message": "알림 내역 조회 성공",
     "data" : [
         {
-        	"notice_number" : 41,
+        	"notice_idx" : 41,
         	"notice_time" : "2020.05.28 16:57" 
         },
         {
-        	"notice_number" : 32,
+        	"notice_idx" : 32,
         	"notice_time" : "2020.05.13 14:33" 
         },
         {
-         	"notice_number" : 17,
+         	"notice_idx" : 17,
         	"notice_time" : "2020.05.09 16:29" 
         },
     ]
