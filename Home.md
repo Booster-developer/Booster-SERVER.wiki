@@ -23,8 +23,7 @@ BASE URL : {EIP}:3000
   * [**[GET] 최근 주문 옵션 정보 - 다은**]()
   * [**[GET] 대기하기 리스트 - 다은**]()
   * [**[GET] 결제 진행 화면(엔진 계산) - 다은**]()
-  * [[PUT] 주문 요청사항 등록 - 다은]()
-  * [[**PUT] 픽업시간 등록 - 다은**]()
+  * [[PUT] 주문 결제 완료(주문요청사항, 픽업시간 등록) - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%EC%A3%BC%EB%AC%B8-%EA%B2%B0%EC%A0%9C-%EC%99%84%EB%A3%8C_%EB%8B%A4%EC%9D%80)
 
 
 * 주문현황
