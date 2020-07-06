@@ -17,7 +17,13 @@
 ### 요청 바디
 | 변수명          | 설명        | 타입   | 비고 |
 | ------------- | ----------- | ------ | ---- |
-|  | 컬러 |  String  |   |
+| file_color | 흑백/컬러 |  String  |  흑백/컬러 |
+| file_direction | 용지 방향 |  String  |  자동/가로/세로 |
+| file_sided_type | 단면/양면 |  String  |  단면/양면(가로넘김)/양면(세로넘김) |
+| file_collect | 모아찍기 |  Int  |   |
+| file_range_start | 인쇄 범위 시작 |  String  | 전체 인쇄 일 경우 여기에 기입  |
+| file_range_end | 인쇄 범위 끝 |  String  |  전체 인쇄 일 경우 여기는 0으로 |
+| file_copy_number | 부수변경 |  Int  |   |
 
 
 
@@ -27,7 +33,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "매장,파일 정보 주문 성공"
+    "message": "옵션 선택 등록 성공"
 }
 ```
 
@@ -36,9 +42,9 @@
 
 ```json
 {
-    "status": 404,
+    "status": 400,
     "success": false,
-    "message": "매장,파일 정보 주문 실패"
+    "message": "옵션 선택 등록 실패"
 }
 ```
 
