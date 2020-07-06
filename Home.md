@@ -14,7 +14,7 @@ BASE URL : {EIP}:3000
   * [[GET] 매장 리스트 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EB%A7%A4%EC%9E%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80)
   * [[GET] 대학교 리스트 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%8C%80%ED%95%99%EA%B5%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80)
   * [[GET] 매장 상세 페이지 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%A7%A4%EC%9E%A5-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80_%EB%8B%A4%EC%9D%80)
-  * [[POST] 즐겨찾기 등록 - 다은]()
+  * [[POST] 즐겨찾기 등록 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0-%EB%93%B1%EB%A1%9D_%EB%8B%A4%EC%9D%80)
 
 * 주문
   * [[POST] 매장, 파일 등록 - 다은]()
