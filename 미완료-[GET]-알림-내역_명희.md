@@ -19,7 +19,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 | 변수명        | 설명      | 타입   | 비고 |
 | ------------- | --------- | ------ | ---- |
 | notice_idx | 주문 번호 | Int    |      |
-| notice_time   | 주문 일시 | String |      |
+| notice_time   | 알림 일시 | String |      |
 
 #### 성공
 
