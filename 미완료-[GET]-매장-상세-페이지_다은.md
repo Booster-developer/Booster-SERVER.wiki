@@ -24,6 +24,7 @@
 | store_time_weekdays | 매장 평일 운영시간   | String |      |
 | store_time_saturday | 매장 토요일 운영시간   | String |      |
 | store_time_sunday | 매장 일요일 운영시간   | String |      |
+| store_phone_number | 매장 전화 번호   | String |      |
 | price_color_double | 컬러 양면 가격   | Int |      |
 | price_color_single | 컬러 단면 가격   | Int |      |
 | price_gray_double | 흑백 양면 가격   | Int |      |
