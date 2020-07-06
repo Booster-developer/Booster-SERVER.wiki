@@ -34,7 +34,10 @@ store_time_weekdays, store_time_saturday, store_time_sunday,
 store_phone_number
 store_favorite
 univ_line
-price_
+price_color_double price_color_single
+price_gray_double, price_color_single
+
+/stores/:univ_idx/list
 
 
 #### 성공 
