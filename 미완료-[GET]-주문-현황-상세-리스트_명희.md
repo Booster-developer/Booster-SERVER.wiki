@@ -26,7 +26,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 
 | 변수명           | 설명             | 타입   | 비고 |
 | ---------------- | ---------------- | ------ | ---- |
-| order_state      | 주문 상태        | String |      |
+| order_state      | 주문 상태        | Int    |0:대기하기 상태, 1: 접수, 2:인쇄중, 3:인쇄완료, 4:픽업완료|
 | order_store_name | 주문 매장명      | String |      |
 | order_idx        | 주문 번호        | Int    |      |
 | order_time       | 주문 일시        | String |      |
