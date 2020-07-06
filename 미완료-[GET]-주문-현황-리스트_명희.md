@@ -29,7 +29,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
   | order_store_name  | 매장명    | String |      |
   | order_time  | 주문 일시 | String |      |
   | order_title | 주문 내역 | String |      |
-  | order_state | 주문 현황 | String |      |
+  | order_state | 주문 처리 상태 | String |      |
 
 
 
