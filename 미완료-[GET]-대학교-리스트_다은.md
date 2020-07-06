@@ -2,7 +2,7 @@
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| GET   |  /university  | 
+| GET   |  /stores/university  | 
 
 
 ### 응답 바디
