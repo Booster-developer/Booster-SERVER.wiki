@@ -2,17 +2,17 @@
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| GET   |  /stores/list  | 
+| GET   |  /stores/:univ_idx/list  | 
 
 ### 요청 헤더
 ```json
 "token" : "dhvksjndfljeoaifjhiewhdoiqwejfoijiu2367teuirgnlkdcmvlmnb d fvwru20i3epdfnjxmcvlksnbgfhsoifjvdsjv"
 ```
 
-### 요청 바디
+### 요청 쿼리
 | 변수명          | 설명        | 타입   | 비고 |
 | ------------- | ----------- | ------ | ---- |
-| univer_name  | 대학교 이름 | String    |      |
+| univer_idx  | 대학교 인덱스 | Int    |      |
 
 ### 응답 바디
 | 변수명          | 설명        | 타입   | 비고 |
