@@ -19,7 +19,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 | 변수명        | 설명             | 타입   | 비고 |
 | ------------- | ---------------- | ------ | ---- |
 | booster_count | 가동 부스터 개수 | Int    |      |
-| order_list| 주문 현황 리스트 | orders |      |
+| order_list| 주문 현황 리스트 | orders | 배열     |
 
 - order_list
 
