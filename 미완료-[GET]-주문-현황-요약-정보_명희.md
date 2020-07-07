@@ -4,7 +4,8 @@
 | ------ | ------------ |
 | GET    | /home/orders |
 
-
+### 해당 View
+<img src="https://user-images.githubusercontent.com/39720852/86837608-1969f780-c0da-11ea-85eb-0a610d6b5869.PNG" width = "30%">
 
 ### 요청 헤더
 
