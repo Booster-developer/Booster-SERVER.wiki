@@ -15,6 +15,7 @@
 | store_name  | 매장 명 | String    |      |
 | store_address | 매장 주소   | String |      |
 <배열 file_info>
+   | file_idx  | 파일 인덱스 | Int    |      |
    | file_name  | 파일 이름 | String    |      |
    | file_path | 파일 주소   | String |      |
 |  |    |  |      |
