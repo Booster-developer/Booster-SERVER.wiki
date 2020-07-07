@@ -37,14 +37,12 @@
             {
                 "file_idx": 1,
                 "file_name": "test",
-                "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png",
-                "file_price": 240
+                "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png"
             },
             {
                 "file_idx": 7,
                 "file_name": "splash_img_logo.png",
-                "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png",
-                "file_price": 60
+                "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png"
             }
         ],
         "order_price": 300
