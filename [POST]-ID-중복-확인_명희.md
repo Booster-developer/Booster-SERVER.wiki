@@ -5,8 +5,8 @@
 | POST   | /users/idcheck |
 
 ### 해당 View
-<img src="https://user-images.githubusercontent.com/39720852/86835077-94c9aa00-c0d6-11ea-8c4e-fe3975779d2e.png" width = "30%" >
-<img src="https://user-images.githubusercontent.com/39720852/86835070-92ffe680-c0d6-11ea-9808-d38b1841aa9e.png" width = "30%" >
+<img src="https://user-images.githubusercontent.com/39720852/86835077-94c9aa00-c0d6-11ea-8c4e-fe3975779d2e.png" width = "40%" >
+<img src="https://user-images.githubusercontent.com/39720852/86835070-92ffe680-c0d6-11ea-9808-d38b1841aa9e.png" width = "40%" >
 
 
 ### 요청 값 설명
