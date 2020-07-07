@@ -26,7 +26,7 @@ BASE URL : {EIP}:3000
   * [[PUT] 주문 요청사항 등록(결제 완료) - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%EC%A3%BC%EB%AC%B8-%EC%9A%94%EC%B2%AD%EC%82%AC%ED%95%AD-%EB%93%B1%EB%A1%9D_%EB%8B%A4%EC%9D%80) 
 
 * 주문하기(바로가기 탭)
-  * [[GET] 바로 주문 매장 선택 리스트 - 다은 ]() -> 미완료
+  * [[GET] 주문 탭 매장 선택 리스트 - 다은 ]() -> 미완료
 
 * 주문현황
   * [[GET] 주문 현황 리스트 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
