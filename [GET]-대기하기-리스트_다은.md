@@ -19,7 +19,7 @@
    | file_name  | 파일 이름 | String    |      |
    | file_path | 파일 주소   | String |      |
 |  |    |  |      |
-| order_price | 주문 가격   | INt |      |
+| order_price | 주문 가격   | Int |      |
 
 
 #### 성공 
