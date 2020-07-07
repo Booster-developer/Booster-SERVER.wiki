@@ -4,7 +4,8 @@
 | ------ | -------------- |
 | GET    | /mypage/notice |
 
-
+### 해당 View
+<img src="https://user-images.githubusercontent.com/39720852/86840355-92b71980-c0dd-11ea-91c3-c7b6768bada0.PNG" width = "30%">
 
 ### 요청 헤더
 
