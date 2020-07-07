@@ -34,7 +34,10 @@
 {
     "status": 200,
     "success": true,
-    "message": "로그인 성공"
+    "message": "로그인 성공",
+    "data": {
+        "accessToken": "dalkdsjfoivzclkzvjnsadfkjqlijqiuweroiuweqjrlkqewn,mnxcv,ncxzljksdfiwqn"
+    }
 }
 ```
 
