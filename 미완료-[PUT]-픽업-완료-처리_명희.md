@@ -4,7 +4,8 @@
 | ------ | --------------------------- |
 | PUT    | /progress/:order_idx/pickup |
 
-
+### 해당 View
+<img src="https://user-images.githubusercontent.com/39720852/86839772-d1989f80-c0dc-11ea-9310-d4913eb45c33.png" width = "30%">
 
 ### 요청 헤더
 
