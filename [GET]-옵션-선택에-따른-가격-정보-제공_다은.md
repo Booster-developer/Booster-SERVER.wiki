@@ -2,7 +2,7 @@
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| GET   |  /orders/:file_idx/options  | 
+| GET   |  /orders/:file_idx/price | 
 
 ### 요청 헤더
 ```json
