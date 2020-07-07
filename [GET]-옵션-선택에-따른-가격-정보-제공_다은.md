@@ -2,7 +2,7 @@
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| PUT   |  /orders/:file_idx/options  | 
+| GET   |  /orders/:file_idx/options  | 
 
 ### 요청 헤더
 ```json
@@ -25,7 +25,10 @@
 | file_range_end | 인쇄 범위 끝 |  Int  |  전체 인쇄 일 경우 여기는 0으로 |
 | file_copy_number | 부수변경 |  Int  |   |
 
-
+### 응답 바디
+| 변수명          | 설명        | 타입   | 비고 |
+| ------------- | ----------- | ------ | ---- |
+| file_price | 파일 당 주문 가격 |  Int  |  |
 
 #### 성공 
 
@@ -33,7 +36,10 @@
 {
     "status": 200,
     "success": true,
-    "message": "옵션 선택 등록 성공"
+    "message": "옵션 선택 등록 성공",
+    "data": {
+        "file_price": 240
+    }
 }
 ```
 
