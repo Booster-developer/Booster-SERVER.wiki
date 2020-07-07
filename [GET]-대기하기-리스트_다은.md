@@ -31,6 +31,8 @@
     "success": true,
     "message": "대기하기 리스트 가져오기 성공",
     "data": {
+        "store_name": "복사왕 김제본",
+        "store_address": "서울시 동작구",
         "file_info": [
             {
                 "file_idx": 1,
