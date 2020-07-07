@@ -38,7 +38,33 @@
     "success": true,
     "message": "결제 진행 정보 가져오기 성공",
     "data": {
-
+        "store_name": "복사왕 김제본",
+        "store_idx": 1,
+        "fileOption": [
+            {
+                "file_name": "test",
+                "file_color": "흑백",
+                "file_direction": "가로",
+                "file_sided_type": "앙면(가로넘김)",
+                "file_collect": 1,
+                "file_copy_number": 3,
+                "file_price": 240,
+                "file_range": "27~13"
+            },
+            {
+                "file_name": "splash_img_logo.png",
+                "file_color": "컬러",
+                "file_direction": "세로",
+                "file_sided_type": "단면",
+                "file_collect": 1,
+                "file_copy_number": 2,
+                "file_price": 60,
+                "file_range": "전체 페이지"
+            }
+        ],
+        "order_price": 300,
+        "user_point": 5000,
+        "user_remain_point": 4700
     }
 }
 ```
