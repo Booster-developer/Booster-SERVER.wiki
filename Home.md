@@ -1,6 +1,6 @@
 **API docs**
 
-BASE URL : {EIP}:3000
+BASE URL : `52.79.218.88:3000`
 
 * 로그인
   * [**[POST] ID 중복 확인 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-ID-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8_%EB%AA%85%ED%9D%AC)
