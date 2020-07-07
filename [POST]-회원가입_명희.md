@@ -4,7 +4,8 @@
 | ------ | ------------- |
 | POST   | /users/signup |
 
-
+### 해당 View
+<img src="https://user-images.githubusercontent.com/39720852/86836789-fdb22180-c0d8-11ea-8988-8627603c8ce5.png" width = "30%" >
 
 ### 요청 값 설명
 
