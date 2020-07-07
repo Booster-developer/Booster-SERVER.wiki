@@ -4,7 +4,8 @@
 | ------ | -------------- |
 | GET    | /progress/list |
 
-
+### 해당 View
+<img src="https://user-images.githubusercontent.com/39720852/86838128-c6dd0b00-c0da-11ea-93c8-d1eaa898d099.png" width = "30%">
 
 ### 요청 헤더
 
