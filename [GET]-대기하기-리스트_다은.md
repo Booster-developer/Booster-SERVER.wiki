@@ -30,8 +30,23 @@
     "status": 200,
     "success": true,
     "message": "대기하기 리스트 가져오기 성공",
-    "data": 
-       
+    "data": {
+        "file_info": [
+            {
+                "file_idx": 1,
+                "file_name": "test",
+                "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png",
+                "file_price": 240
+            },
+            {
+                "file_idx": 7,
+                "file_name": "splash_img_logo.png",
+                "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png",
+                "file_price": 60
+            }
+        ],
+        "order_price": 300
+    }
 }
 ```
 #### 실패
