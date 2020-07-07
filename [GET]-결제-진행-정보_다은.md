@@ -1,0 +1,63 @@
+## 결제 진행 정보 
+
+| 메소드 | 경로   | 
+| ------ | ------ | 
+| GET   |  /orders/:order_idx/payment  | 
+
+### 요청 쿼리
+| 변수명          | 설명        | 타입   | 비고 |
+| ------------- | ----------- | ------ | ---- |
+| order_idx  | 주문 인덱스 | Int    |      |
+
+### 응답 바디
+| 변수명          | 설명        | 타입   | 비고 |
+| ------------- | ----------- | ------ | ---- |
+| store_name  | 매장 명 | String    |      |
+| store_idx | 주문 번호   | Int |      |
+< 배열 file_info>
+| file_name  | 파일 이름 | String    |      |
+| file_color |  흑백/컬러 | String |      |
+| file_direction | 자동/가로/세로  | String |      |
+| file_sided_type | 단면/양면(가로넘김)/양면(세로넘김)   | String |      |
+| file_collect | 모아찍기   | Int | '개'는 클라에서 붙여주세요~!     |
+| file_range | 페이지 범위   | String |  ex. 4~7, 전체 페이지    |
+| file_copy_number | 인쇄 부수   | Int |   '부'는 클라에서 붙여주세요~!   |
+| file_price | 파일 결제 금액   | Int |  '원'은 클라에서 붙여주세요~!    |
+|  |    |  |      |
+| order_price | 총 결제금액   | Int |      |
+| user_point | 현재 내 엔진   | Int |      |
+| user_remain_point | 결제 후 엔진   | Int |      |
+
+
+#### 성공 
+
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "결제 진행 정보 가져오기 성공",
+    "data": {
+
+    }
+}
+```
+#### 실패
+
+```json
+{
+    "status": 404,
+    "success": false,
+    "message": "결제 진행 정보 가져오기 실패"
+}
+```
+
+#### INTERNAL SERVER ERROR
+
+```json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 에러"
+}
+```
