@@ -28,13 +28,15 @@
 {
     "status": 200,
     "success": true,
-    "message": "팝업 옵션 정보 가져오기 성공",
+    "message": "결제 진행 정보 가져오기 성공",
     "data": {
-                "file_color": "흑백",
-                "file_direction": "가로",
-                "file_sided_type": "앙면(가로넘김)",
-                "file_collect": 1,
-                "file_copy_number": 3
+        "file_color": "흑백",
+        "file_direction": "가로",
+        "file_sided_type": "앙면(가로넘김)",
+        "file_collect": 1,
+        "file_copy_number": 3,
+        "file_range": "13~27"
+    }
 }
 ```
 #### 실패
