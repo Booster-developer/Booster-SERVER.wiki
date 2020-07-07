@@ -4,7 +4,8 @@
 | ------ | ------------------------- |
 | GET    | /progress/:order_idx/list |
 
-
+### 해당 View
+<img src="https://user-images.githubusercontent.com/39720852/86839436-64850a00-c0dc-11ea-82e2-43451c849ee8.PNG" width = "30%">
 
 ### 요청 헤더
 
