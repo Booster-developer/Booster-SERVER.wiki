@@ -4,6 +4,7 @@
 | ------ | ------ | 
 | GET   |  /stores/university  | 
 
+## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86886851-9a54dd80-c132-11ea-8c9e-db49cbf3f38f.png" width="30%">
 
 ### 응답 바디
