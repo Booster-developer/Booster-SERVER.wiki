@@ -4,6 +4,8 @@
 | ------ | ------ | 
 | GET   |  /stores/:store_idx/detail   | 
 
+<img src = https://user-images.githubusercontent.com/46866476/86886587-29adc100-c132-11ea-8448-0d419a69c6ee.png width="30%"/>
+
 ### 요청 헤더
 ```json
 "token" : "dhvksjndfljeoaifjhiewhdoiqwejfoijiu2367teuirgnlkdcmvlmnbdfvwru20i3epdfnjxmcvlksnbgfhsoifjvdsjv"
