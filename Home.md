@@ -31,7 +31,7 @@ BASE URL : `52.79.218.88:3000`
 
 * 주문현황
   * [**[GET] 주문 현황 리스트 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
-  * [[GET] 주문 현황 상세 리스트 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EC%83%81%EC%84%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
+  * [**[GET] 주문 현황 상세 리스트 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EC%83%81%EC%84%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
   * [[DELETE] 주문 취소 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BDELETE%5D-%EC%A3%BC%EB%AC%B8-%EC%B7%A8%EC%86%8C_%EB%AA%85%ED%9D%AC)
   * [[PUT] 픽업 완료 처리 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BPUT%5D-%ED%94%BD%EC%97%85-%EC%99%84%EB%A3%8C-%EC%B2%98%EB%A6%AC_%EB%AA%85%ED%9D%AC)
 
