@@ -35,7 +35,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "옵션 선택에 따른 가격 정보 제공 성공"
+    "message": "옵션 선택 주문 성공"
 }
 ```
 
