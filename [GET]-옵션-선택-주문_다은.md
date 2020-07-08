@@ -4,6 +4,7 @@
 | ------ | ------ | 
 | GET   |  /orders/:file_idx/price | 
 
+## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86888099-9a55dd00-c134-11ea-802c-4136f60d6bdb.png" width="30%">
 
 ### 요청 헤더
