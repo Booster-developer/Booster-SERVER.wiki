@@ -22,7 +22,7 @@
 #### 즐겨찾기 등록 -성공
 ```json
 {
-    "status": 200,
+    "status": 201,
     "success": true,
     "message": "매장 즐겨찾기 등록 성공"
 }
