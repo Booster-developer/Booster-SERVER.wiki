@@ -20,6 +20,7 @@
 <배열 file_info>
    | file_idx  | 파일 인덱스 | Int    |      |
    | file_name  | 파일 이름 | String    |      |
+   | file_extension  | 파일 확장자 | String    |      |
    | file_path | 파일 주소   | String |      |
 |  |    |  |      |
 | order_price | 주문 가격   | Int |      |
@@ -40,11 +41,13 @@
             {
                 "file_idx": 1,
                 "file_name": "test",
+                "file_extension" : "png",
                 "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png"
             },
             {
                 "file_idx": 7,
-                "file_name": "splash_img_logo.png",
+                "file_name": "splash_img_logo",
+                "file_extension" : "png",
                 "file_path": "https://dsdfdsfsdf/Booster/1594052825689.png"
             }
         ],
