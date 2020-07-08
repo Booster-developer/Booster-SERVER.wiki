@@ -56,9 +56,9 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
     "success": true,
     "message": "알림 내역 조회 성공",
     "data" : {
-     	"order_state" : "접수중",
-        "order_store_name" : "복사왕 김제본",
         "order_idx" : 62,
+        "order_store_name" : "복사왕 김제본",
+     	"order_state" : "접수중",
         "order_time" : "2020.07.18 07:32",
         "order_price" : 2100,
         "order_comment" : "스테이플러 찍어주세요",
