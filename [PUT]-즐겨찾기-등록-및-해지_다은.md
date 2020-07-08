@@ -1,8 +1,8 @@
-## 즐겨찾기 등록
+## 즐겨찾기 등록 및 해지
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| POST   |  /stores/:store_idx/favorite  | 
+| PUT   |  /stores/:store_idx/favorite  | 
 
 ## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86887382-6af2a080-c133-11ea-9f34-7529641079b5.png" width="30%">
@@ -19,8 +19,7 @@
 
 
 
-#### 성공 
-
+#### 즐겨찾기 등록 -성공
 ```json
 {
     "status": 200,
@@ -29,16 +28,15 @@
 }
 ```
 
-
-#### 이미 등록된 매장일 때 - 실패
-
+#### 즐겨찾기 해지 -성공
 ```json
 {
-    "status": 400,
-    "success": false,
-    "message": "이미 즐겨찾기 등록된 매장입니다."
+    "status": 200,
+    "success": true,
+    "message": "매장 즐겨찾기 해지 성공"
 }
 ```
+
 
 #### INTERNAL SERVER ERROR
 
