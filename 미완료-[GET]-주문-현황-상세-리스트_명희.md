@@ -54,7 +54,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 {
     "status": 200,
     "success": true,
-    "message": "알림 내역 조회 성공",
+    "message": "주문 현호아 상세 리스트 가져오기 성공",
     "data" : {
         "order_idx" : 62,
         "order_store_name" : "복사왕 김제본",
