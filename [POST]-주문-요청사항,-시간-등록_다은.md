@@ -2,7 +2,7 @@
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| PUT   |  /orders/:order_idx/request |
+| POST   |  /orders/:order_idx/request |
 
 <img src="https://user-images.githubusercontent.com/46866476/86888671-88286e80-c135-11ea-8eeb-59f301fb3d72.png" width="30%">
 
