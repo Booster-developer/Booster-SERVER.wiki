@@ -31,7 +31,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 {
     "status": 200,
     "success": true,
-    "message": "픽업 처리 성공"
+    "message": "픽업 완료 처리 성공"
 }
 ```
 
