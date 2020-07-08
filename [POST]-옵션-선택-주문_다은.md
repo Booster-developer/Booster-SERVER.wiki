@@ -24,8 +24,8 @@
 | file_direction | 용지 방향 |  String  |  자동/가로/세로 |
 | file_sided_type | 단면/양면 |  String  |  단면/양면(가로넘김)/양면(세로넘김) |
 | file_collect | 모아찍기 |  Int  |   |
-| file_range_start | 인쇄 범위 시작 |  Int  | 전체 인쇄 일 경우 여기에 기입  |
-| file_range_end | 인쇄 범위 끝 |  Int  |  전체 인쇄 일 경우 여기는 0으로 |
+| file_range_start | 인쇄 범위 시작 |  Int  | 전체 인쇄 일 경우 0 으로 기입  |
+| file_range_end | 인쇄 범위 끝 |  Int  |  전체 인쇄 일 경우 0 으로 기입 |
 | file_copy_number | 부수변경 |  Int  |   |
 
 
