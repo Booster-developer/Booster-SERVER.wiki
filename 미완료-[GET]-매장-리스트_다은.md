@@ -4,6 +4,7 @@
 | ------ | ------ | 
 | GET   |  /stores/:univ_idx/list  | 
 
+## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86886862-9de86480-c132-11ea-9463-feadd4a6fff0.png" width="30%">
 
 ### 요청 헤더
