@@ -1,8 +1,10 @@
-## 주문 요청사항 등록
+## 주문 요청사항, 시간 등록(+ 내 엔진 업데이트, 주문 시간 등록)
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
 | PUT   |  /orders/:order_idx/request |
+
+<img src="https://user-images.githubusercontent.com/46866476/86888671-88286e80-c135-11ea-8eeb-59f301fb3d72.png" width="30%">
 
 ### 요청 헤더
 ```json
