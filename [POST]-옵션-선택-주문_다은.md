@@ -2,7 +2,7 @@
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| GET   |  /orders/:file_idx/price | 
+| POST   |  /orders/:file_idx/options | 
 
 ## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86888099-9a55dd00-c134-11ea-802c-4136f60d6bdb.png" width="30%">
@@ -28,10 +28,6 @@
 | file_range_end | 인쇄 범위 끝 |  Int  |  전체 인쇄 일 경우 여기는 0으로 |
 | file_copy_number | 부수변경 |  Int  |   |
 
-### 응답 바디
-| 변수명          | 설명        | 타입   | 비고 |
-| ------------- | ----------- | ------ | ---- |
-| file_price | 파일 당 주문 가격 |  Int  |  |
 
 #### 성공 
 
@@ -39,10 +35,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "옵션 선택에 따른 가격 정보 제공 성공",
-    "data": {
-        "file_price": 240
-    }
+    "message": "옵션 선택에 따른 가격 정보 제공 성공"
 }
 ```
 
@@ -53,7 +46,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "옵션 선택에 따른 가격 정보 제공 실패"
+    "message": "옵션 선택 주문 실패"
 }
 ```
 
