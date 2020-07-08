@@ -4,6 +4,7 @@
 | ------ | ------ | 
 | POST   |  /stores/:store_idx/favorite  | 
 
+## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86887382-6af2a080-c133-11ea-9f34-7529641079b5.png" width="30%">
 
 ### 요청 헤더
