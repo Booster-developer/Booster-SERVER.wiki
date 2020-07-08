@@ -19,6 +19,7 @@
 | store_idx | 주문 번호   | Int |      |
 < 배열 file_info>
 | file_name  | 파일 이름 | String    |      |
+| file_extension  | 파일 확장자 | String    |      |
 | file_color |  흑백/컬러 | String |      |
 | file_direction | 자동/가로/세로  | String |      |
 | file_sided_type | 단면/양면(가로넘김)/양면(세로넘김)   | String |      |
@@ -46,6 +47,7 @@
         "fileOption": [
             {
                 "file_name": "test",
+                "file_extension" :"png",
                 "file_color": "흑백",
                 "file_direction": "가로",
                 "file_sided_type": "앙면(가로넘김)",
@@ -55,7 +57,8 @@
                 "file_range": "27~13"
             },
             {
-                "file_name": "splash_img_logo.png",
+                "file_name": "splash_img_logo",
+                "file_extension" :"png",
                 "file_color": "컬러",
                 "file_direction": "세로",
                 "file_sided_type": "단면",
