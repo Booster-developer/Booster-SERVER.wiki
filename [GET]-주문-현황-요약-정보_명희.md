@@ -28,7 +28,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 {
     "status": 200,
     "success": true,
-    "message": "주문 현황 요약 정보 조회 성공",
+    "message": "주문 현황 요약 정보 가져오기 성공",
     "data" : {
         "home_state" : 3,
         "summary" : [
