@@ -17,7 +17,7 @@ BASE URL : `52.79.218.88:3000`
   * [[PUT] 즐겨찾기 등록 및 해지- 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0-%EB%93%B1%EB%A1%9D-%EB%B0%8F-%ED%95%B4%EC%A7%80_%EB%8B%A4%EC%9D%80)
 
 * 주문
-  * [[POST] 매장 정보 주문 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EB%A7%A4%EC%9E%A5-%EC%A0%95%EB%B3%B4-%EC%A3%BC%EB%AC%B8_%EB%8B%A4%EC%9D%80)
+  * [[POST] 매장 정보 주문 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EB%A7%A4%EC%9E%A5-%EC%A0%95%EB%B3%B4-%EC%A3%BC%EB%AC%B8-_%EB%8B%A4%EC%9D%80)
   * [[POST] 파일 정보 주문 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%ED%8C%8C%EC%9D%BC-%EC%A0%95%EB%B3%B4-%EC%A3%BC%EB%AC%B8_%EB%8B%A4%EC%9D%80)
   * [[PUT] 옵션 선택 주문 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%98%B5%EC%85%98-%EC%84%A0%ED%83%9D-%EC%A3%BC%EB%AC%B8_%EB%8B%A4%EC%9D%80) 
   * [[GET] 대기하기 리스트 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%8C%80%EA%B8%B0%ED%95%98%EA%B8%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80)
