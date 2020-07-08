@@ -27,7 +27,7 @@ BASE URL : `52.79.218.88:3000`
   * [[DELETE] 주문 파일 삭제 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BDELETE%5D-%EC%A3%BC%EB%AC%B8-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C_%EB%8B%A4%EC%9D%80)
 
 * 주문하기(바로가기 탭)
-  * [[GET] 주문 탭 매장 선택 리스트 - 다은 ](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%83%AD-%EB%A7%A4%EC%9E%A5-%EC%84%A0%ED%83%9D-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80) 
+  * [[GET] 주문 탭 매장 선택 리스트 - 다은 ](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%83%AD-%EB%A7%A4%EC%9E%A5-%EC%84%A0%ED%83%9D-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80) -> 미완료
 
 * 주문현황
   * [[GET] 주문 현황 리스트 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
