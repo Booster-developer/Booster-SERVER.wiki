@@ -5,8 +5,8 @@
 | DELETE | /orders/:order_idx |
 
 ### 해당 View
-<img src="https://user-images.githubusercontent.com/39720852/86839772-d1989f80-c0dc-11ea-9310-d4913eb45c33.png" width = "30%">
 <img src="https://user-images.githubusercontent.com/46866476/86889454-b9556e80-c136-11ea-8033-8d689817e146.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/86839772-d1989f80-c0dc-11ea-9310-d4913eb45c33.png" width = "30%">
 
 ### 요청 헤더
 
