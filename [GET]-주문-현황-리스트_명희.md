@@ -40,7 +40,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 {
     "status": 200,
     "success": true,
-    "message": "주문 현황 리스트 조회 성공",
+    "message": "주문 현황 리스트 가져오기 성공",
     "data" : {
         "booster_count" : 3,
         "order_list" : [
