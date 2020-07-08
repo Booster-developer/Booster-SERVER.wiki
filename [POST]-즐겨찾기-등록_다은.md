@@ -4,6 +4,8 @@
 | ------ | ------ | 
 | POST   |  /stores/:store_idx/favorite  | 
 
+<img src="https://user-images.githubusercontent.com/46866476/86887382-6af2a080-c133-11ea-9f34-7529641079b5.png width="30%">
+
 ### 요청 헤더
 ```json
 "token" : "dhvksjndfljeoaifjhiewhdoiqwejfoijiu2367teuirgnlkdcmvlmnb d fvwru20i3epdfnjxmcvlksnbgfhsoifjvdsjv"
