@@ -24,7 +24,7 @@ BASE URL : `52.79.218.88:3000`
   * [[GET] 팝업 옵션 정보 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%ED%8C%9D%EC%97%85-%EC%98%B5%EC%85%98-%EC%A0%95%EB%B3%B4_%EB%8B%A4%EC%9D%80)
   * [[GET] 결제 진행 정보 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EA%B2%B0%EC%A0%9C-%EC%A7%84%ED%96%89-%EC%A0%95%EB%B3%B4_%EB%8B%A4%EC%9D%80) 
   * [[PUT] 주문 요청사항 등록(결제 완료) - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%EC%A3%BC%EB%AC%B8-%EC%9A%94%EC%B2%AD%EC%82%AC%ED%95%AD-%EB%93%B1%EB%A1%9D_%EB%8B%A4%EC%9D%80) 
-  * [[DELETE] 주문 파일 삭제 - 다은]() -> 미완료
+  * [[DELETE] 주문 파일 삭제 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BDELETE%5D-%EC%A3%BC%EB%AC%B8-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C_%EB%8B%A4%EC%9D%80) -> 미완료
   * [[DELETE] 주문 초기화 - 다은]() -> 미완료
 
 * 주문하기(바로가기 탭)
