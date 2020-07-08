@@ -4,6 +4,11 @@
 | ------ | ------ | 
 | POST   |  /orders/:order_idx/file | 
 
+<img src="https://user-images.githubusercontent.com/46866476/86887868-392e0980-c134-11ea-862f-c446bb887a88.png" width="30%">
+
+'+' 버튼 선택해서 로컬 저장소로 이동 후 파일 선택 했을 때의 경우 ! !
+
+
 ### 요청 헤더
 ```json
 "token" : "dhvksjndfljeoaifjhiewhdoiqwejfoijiu2367teuirgnlkdcmvlmnbdfvwru20i3epdfnjxmcvlksnbgfhsoifjvdsjv"
