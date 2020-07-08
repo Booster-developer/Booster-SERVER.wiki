@@ -27,9 +27,9 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 
 | 변수명           | 설명             | 타입   | 비고 |
 | ---------------- | ---------------- | ------ | ---- |
-| order_state      | 주문 상태        | Int    |0:대기하기 상태, 1: 접수, 2:인쇄중, 3:인쇄완료, 4:픽업완료|
-| order_store_name | 주문 매장명      | String |      |
 | order_idx        | 주문 번호        | Int    |      |
+| order_store_name | 주문 매장명      | String |      |
+| order_state      | 주문 상태        | Int    |0:대기하기 상태, 1: 접수, 2:인쇄중, 3:인쇄완료, 4:픽업완료|
 | order_time       | 주문 일시        | String |      |
 | order_price      | 총 결제 금액     | Int    |      |
 | order_comment    | 주문 요청 사항   | String |      |
@@ -41,12 +41,12 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
   | ---------------------- | ------------- | ------ | ---- |
   | file_name              | 파일명        | Int    |      |
   | file_color             | 컬러 여부     | String |      |
-  | file_range             | 범위          | String |      |
-  | file_sided             | 양/단면 여부  | String |      |
+  | file_range_start       | 범위(시작)    | Int    |      |
+  | file_range_end         | 범위(끝)      | Int    |      |
+  | file_sided_type        | 양/단면 여부  | String |      |
   | file_direction         | 용지 방향     | String |      |
   | file_collect           | 모아찍기      | Int    |      |
-  | file_collect_direction | 모아찍기 방향 | String |      |
-  | file_copy_num          | 부수          | Int    |      |
+  | file_copy_number       | 부수          | Int    |      |
 
 #### 성공
 
@@ -66,22 +66,22 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
         	{
                 "file_name" : "데이터분석 강의노트.PDF",
             	"file_color" : "컬러",
-                "file_range" : "전범위",
-                "file_sided" : "양면-가로넘김",
+                "file_range_start" : 0,
+                "file_range_end" : 0,
+                "file_sided_type" : "양면-가로넘김",
                 "file_direction" : "가로",
-                "file_collect" : 1,
-                "file_collect_direction" : "가로",
-                "file_copy_num" : 1
+                "file_collect" : 1
+                "file_copy_number" : 1
             },
             {
                 "file_name" : "부스터최고야.PDF",
             	"file_color" : "흑백",
-                "file_range" : "3-4",
-                "file_sided" : "단면",
+                "file_range_start" : 3,
+                "file_range_end" : 4,
+                "file_sided_type" : "단면",
                 "file_direction" : "세로",
-                "file_collect" : 2,
-                "file_collect_direction" : "세로",
-                "file_copy_num" : 2
+                "file_collect" : 2
+                "file_copy_number" : 2
             }
         ]    
     }
