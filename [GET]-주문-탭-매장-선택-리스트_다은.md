@@ -40,48 +40,48 @@
     "status": 200,
     "success": true,
     "message": "주문 탭 매장 선택 리스트 성공",
-    "data": [
+    "data": {
         "recent_order_store": {
-              "store_idx" : 1,
-              "store_name" : "복사왕 김제본",
-              "store_image" : "http://dkfnlkv.png",
-              "store_address" : "서울시 동작구"
-        }
-        "favorite_store" : [
-              {
-                  "store_idx" : 1,
-                  "store_name" : "복사왕 김제본",
-                  "store_image" : "http://dkfnlkv.png",
-                  "store_address" : "서울시 동작구"
-              },
-              {
-                  "store_idx" : 2,
-                  "store_name" : "복사왕 김제본",
-                  "store_image" : "http://dkfnlkv.png",
-                  "store_address" : "서울시 동작구"
-              }
+            "store_idx": 1,
+            "store_name": "복사왕 김제본",
+            "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+            "store_address": "서울시 동작구"
+        },
+        "favorite_store": [
+            {
+                "store_idx": 1,
+                "store_name": "복사왕 김제본",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울시 동작구"
+            },
+            {
+                "store_idx": 4,
+                "store_name": "제본왕 김제본",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울시 동작구"
+            }
+        ],
+        "store_all": [
+            {
+                "store_idx": 1,
+                "store_name": "복사왕 김제본",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울시 동작구"
+            },
+            {
+                "store_idx": 4,
+                "store_name": "제본왕 김제본",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울시 동작구"
+            },
+            {
+                "store_idx": 5,
+                "store_name": "제본왕 김제본",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울시 동작구"
+            }
         ]
-        "store_all" : [
-              {
-                  "store_idx" : 1,
-                  "store_name" : "복사왕 김제본",
-                  "store_image" : "http://dkfnlkv.png",
-                  "store_address" : "서울시 동작구"
-              },
-              {
-                  "store_idx" : 2,
-                  "store_name" : "복사왕 김제본",
-                  "store_image" : "http://dkfnlkv.png",
-                  "store_address" : "서울시 동작구"
-              },
-              {
-                  "store_idx" : 3,
-                  "store_name" : "복사왕 김제본",
-                  "store_image" : "http://dkfnlkv.png",
-                  "store_address" : "서울시 동작구"
-              }
-        ]
-    ]
+    }
 }
 ```
 #### 실패
