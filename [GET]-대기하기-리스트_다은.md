@@ -4,6 +4,7 @@
 | ------ | ------ | 
 | GET   |  /orders/:order_idx/list  | 
 
+## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86888260-d7ba6a80-c134-11ea-9ad8-0ae744001e19.png" width="30%">
 
 ### 요청 쿼리
