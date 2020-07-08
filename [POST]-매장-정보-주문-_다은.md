@@ -4,6 +4,7 @@
 | ------ | ------ | 
 | POST   |  /orders/:store_idx | 
 
+## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86887649-d76d9f80-c133-11ea-9a32-7e33f2ce67b9.png" width="30%">
 
 ### 요청 헤더
