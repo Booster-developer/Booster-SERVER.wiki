@@ -7,6 +7,10 @@
 ## 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86888388-09cbcc80-c135-11ea-967f-bde9bfd5226b.png" width="30%">
 
+### 요청 헤더
+```json
+"token" : "dhvksjndfljeoaifjhiewhdoiqwejfoijiu2367teuirgnlkdcmvlmnbdfvwru20i3epdfnjxmcvlksnbgfhsoifjvdsjv"
+```
 
 ### 요청 쿼리
 | 변수명          | 설명        | 타입   | 비고 |
