@@ -45,9 +45,6 @@
             {
                 "store_idx": 4,
                 "store_name": "제본왕 김제본",
-                "store_time_weekdays": "08:00-22:00",
-                "store_time_saturday": "04:00-20:00",
-                "store_time_sunday": "08:00~20:00",
                 "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
                 "store_location": "7번출구 200m",
                 "price_color_double": 50,
@@ -62,9 +59,6 @@
             {
                 "store_idx": 6,
                 "store_name": "제본왕 김제본",
-                "store_time_weekdays": "08:00-22:00",
-                "store_time_saturday": "04:00-20:00",
-                "store_time_sunday": "08:00~20:00",
                 "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
                 "store_location": "7번출구 200m",
                 "price_color_double": 50,
@@ -79,9 +73,6 @@
             {
                 "store_idx": 1,
                 "store_name": "복사왕 김제본",
-                "store_time_weekdays": "08:00-22:00",
-                "store_time_saturday": "휴무",
-                "store_time_sunday": "08:00~20:00",
                 "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
                 "store_location": "7번출구 200m",
                 "price_color_double": 50,
@@ -96,9 +87,6 @@
             {
                 "store_idx": 5,
                 "store_name": "제본왕 김제본",
-                "store_time_weekdays": "08:00-22:00",
-                "store_time_saturday": "휴무",
-                "store_time_sunday": "08:00~20:00",
                 "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
                 "store_location": "7번출구 200m",
                 "price_color_double": 50,
