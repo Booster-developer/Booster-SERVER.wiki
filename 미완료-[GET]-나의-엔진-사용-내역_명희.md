@@ -37,7 +37,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 {
     "status": 200,
     "success": true,
-    "message": "픽업 처리 성공",
+    "message": "나의 엔진 사용 내역 가져오기 성공",
     "data" : {
         "engine_point" : 800,
         "engine_list" : [
