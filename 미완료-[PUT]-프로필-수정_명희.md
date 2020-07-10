@@ -20,7 +20,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 | key             | 설명            | 타입   | 비고 |
 | --------------- | --------------- | ------ | ---- |
 | user_name       | 변경할 이름     | String |      |
-| user_university | 변경할 대학교   | String |      |
+| user_university | user의 대학교 인덱스	 | Int |      |
 | user_pw         | 변경할 비밀번호 | String |      |
 
 
@@ -30,7 +30,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 ```json
 {
     "user_name" : "천부와아아아아앙",
-    "user_university" : "부릉대학교",
+    "user_university" : 2,
     "user_pw" : "abcd"
 }
 ```
@@ -48,7 +48,7 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
     "message": "프로필 수정 성공",
     "data" : {
         "user_name" : "천부와아아아아앙",
-        "user_university" : "부릉대학교",
+        "user_university" : 2,
         "user_pw" : "abcd"
 	}
 }
