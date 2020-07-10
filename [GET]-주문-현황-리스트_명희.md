@@ -10,7 +10,7 @@
 ### 요청 헤더
 
 ```json
-token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
+token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EC%97%94%EC%A7%84-%EC%82%AC%EC%9A%A9-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC"
 ```
 
 
