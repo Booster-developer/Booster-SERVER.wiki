@@ -28,6 +28,8 @@
 | price_color_single | 컬러 단면 가격   | Int |      |
 | price_gray_double | 흑백 양면 가격   | Int |      |
 | price_gray_single | 흑백 단면 가격   | Int |      |
+| store_x_location | 매장 x 좌표   | Double |      |
+| store_y_location | 매장 y 좌표   | Double |      |
 | store_favorite | 매장 즐겨찾기 유무   | Boolean | 0: 일반 매장, 1: 즐겨찾는 매장     |
 | store_open | 매장 활성 유무   | Boolean | 0: 비활성(미운영) 매장, 1: 활성(운영) 매장     |
 
@@ -51,6 +53,8 @@
                 "price_color_single": 30,
                 "price_gray_double": 40,
                 "price_gray_single": 50,
+                "store_x_location": 37.494916,
+                "store_y_location": 126.958349,
                 "store_favorite": 1,
                 "store_open": 1
             }
@@ -65,6 +69,8 @@
                 "price_color_single": 30,
                 "price_gray_double": 40,
                 "price_gray_single": 50,
+                "store_x_location": 37.494916,
+                "store_y_location": 126.958349,
                 "store_favorite": 0,
                 "store_open": 1
             }
@@ -79,6 +85,8 @@
                 "price_color_single": 30,
                 "price_gray_double": 40,
                 "price_gray_single": 50,
+                "store_x_location": 37.494916,
+                "store_y_location": 126.958349,
                 "store_favorite": 1,
                 "store_open": 0
             }
@@ -93,6 +101,8 @@
                 "price_color_single": 30,
                 "price_gray_double": 40,
                 "price_gray_single": 50,
+                "store_x_location": 37.494916,
+                "store_y_location": 126.958349,
                 "store_favorite": 0,
                 "store_open": 0
             }
