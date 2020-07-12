@@ -84,6 +84,57 @@
     }
 }
 ```
+
+
+#### 성공 - 최근, 즐겨찾기 매장 없을 때
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "주문 탭 매장 선택 리스트 성공",
+    "data": {
+        "favorite_store": [],
+        "store_all": [
+            {
+                "store_idx": 1,
+                "store_name": "복사왕 김제본",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울 동작구 사당로 36"
+            },
+            {
+                "store_idx": 2,
+                "store_name": "혜성복사",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울 동작구 사당로 32"
+            },
+            {
+                "store_idx": 3,
+                "store_name": "숭실복사",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울 동작구 사당로 42"
+            },
+            {
+                "store_idx": 4,
+                "store_name": "진흥 인쇄랜드",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울 동작구 사당로 8"
+            },
+            {
+                "store_idx": 5,
+                "store_name": "현대문화사",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울 동작구 사당로 18-1"
+            },
+            {
+                "store_idx": 6,
+                "store_name": "더숲",
+                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+                "store_address": "서울 동작구 상도로 369"
+            }
+        ]
+    }
+}
+```
 #### 실패
 
 ```json
