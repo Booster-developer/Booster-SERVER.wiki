@@ -2,7 +2,7 @@
 
 | 메소드 | 경로               |
 | ------ | ------------------ |
-| DELETE | /orders/:order_idx |
+| DELETE | /progress/:order_idx |
 
 ### 해당 View
 <img src="https://user-images.githubusercontent.com/46866476/86889454-b9556e80-c136-11ea-8033-8d689817e146.png" width="30%">
