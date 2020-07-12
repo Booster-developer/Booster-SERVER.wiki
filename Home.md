@@ -3,12 +3,12 @@
 BASE URL : `52.79.218.88:3000`
 
 * 로그인
-  * [**[POST] ID 중복 확인 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-ID-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8_%EB%AA%85%ED%9D%AC)
-  * [**[POST] 회원가입 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%AA%85%ED%9D%AC)
-  * [**[POST] 로그인 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EB%AA%85%ED%9D%AC)
+  * [[POST] ID 중복 확인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-ID-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8_%EB%AA%85%ED%9D%AC)
+  * [[POST] 회원가입 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85_%EB%AA%85%ED%9D%AC)
+  * [[POST] 로그인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EB%AA%85%ED%9D%AC)
 
 * 홈
-  * [**[GET] 주문 현황 요약 정보 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EC%9A%94%EC%95%BD-%EC%A0%95%EB%B3%B4_%EB%AA%85%ED%9D%AC)
+  * [[GET] 주문 현황 요약 정보 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EC%9A%94%EC%95%BD-%EC%A0%95%EB%B3%B4_%EB%AA%85%ED%9D%AC)
 
 * 매장
   * [[GET] 매장 리스트 - 다은](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BGET%5D-%EB%A7%A4%EC%9E%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80) 
@@ -30,12 +30,12 @@ BASE URL : `52.79.218.88:3000`
   * [[GET] 주문 탭 매장 선택 리스트 - 다은 ](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%83%AD-%EB%A7%A4%EC%9E%A5-%EC%84%A0%ED%83%9D-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%8B%A4%EC%9D%80)
 
 * 주문현황
-  * [**[GET] 주문 현황 리스트 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
-  * [**[GET] 주문 현황 상세 리스트 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EC%83%81%EC%84%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
-  * [[DELETE] 주문 취소 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%EB%AF%B8%EC%99%84%EB%A3%8C-%5BDELETE%5D-%EC%A3%BC%EB%AC%B8-%EC%B7%A8%EC%86%8C_%EB%AA%85%ED%9D%AC)
+  * [[GET] 주문 현황 리스트 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
+  * [[GET] 주문 현황 상세 리스트 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%A3%BC%EB%AC%B8-%ED%98%84%ED%99%A9-%EC%83%81%EC%84%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8_%EB%AA%85%ED%9D%AC)
+  * [[DELETE] 주문 취소 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BDELETE%5D-%EC%A3%BC%EB%AC%B8-%EC%B7%A8%EC%86%8C_%EB%AA%85%ED%9D%AC)
   * [**[PUT] 픽업 완료 처리 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%ED%94%BD%EC%97%85-%EC%99%84%EB%A3%8C-%EC%B2%98%EB%A6%AC_%EB%AA%85%ED%9D%AC)
 
 * 마이페이지
-  * [**[PUT] 프로필 수정 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95_%EB%AA%85%ED%9D%AC)
-  * [**[GET] 나의 엔진 사용 내역 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EC%97%94%EC%A7%84-%EC%82%AC%EC%9A%A9-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC)
-  * [**[GET] 알림 내역 - 명희**](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%95%8C%EB%A6%BC-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC)
+  * [[PUT] 프로필 수정 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95_%EB%AA%85%ED%9D%AC)
+  * [[GET] 나의 엔진 사용 내역 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EC%97%94%EC%A7%84-%EC%82%AC%EC%9A%A9-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC)
+  * [[GET] 알림 내역 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%95%8C%EB%A6%BC-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC)
