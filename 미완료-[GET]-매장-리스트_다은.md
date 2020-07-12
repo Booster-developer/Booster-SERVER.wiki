@@ -33,7 +33,6 @@
 | store_favorite | 매장 즐겨찾기 유무   | Boolean | 0: 일반 매장, 1: 즐겨찾는 매장     |
 | store_open | 매장 활성 유무   | Boolean | 0: 비활성(미운영) 매장, 1: 활성(운영) 매장     |
 
-배열 4개 순서 => openFavoriteStore(운영 즐겨찾기 매장), openStore(운영 일반 매장), closeFavoriteStore(미운영 즐겨찾기 매장), closeStore(미운영 일반 매장)
 
 #### 성공 
 
@@ -42,72 +41,92 @@
     "status": 200,
     "success": true,
     "message": "매장 리스트 가져오기 성공",
-    "data": {
-        "openFavoriteStore": [
-            {
-                "store_idx": 4,
-                "store_name": "제본왕 김제본",
-                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
-                "store_location": "7번출구 200m",
-                "price_color_double": 50,
-                "price_color_single": 30,
-                "price_gray_double": 40,
-                "price_gray_single": 50,
-                "store_x_location": 37.494916,
-                "store_y_location": 126.958349,
-                "store_favorite": 1,
-                "store_open": 1
-            }
-        ],
-        "openStore": [
-            {
-                "store_idx": 6,
-                "store_name": "제본왕 김제본",
-                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
-                "store_location": "7번출구 200m",
-                "price_color_double": 50,
-                "price_color_single": 30,
-                "price_gray_double": 40,
-                "price_gray_single": 50,
-                "store_x_location": 37.494916,
-                "store_y_location": 126.958349,
-                "store_favorite": 0,
-                "store_open": 1
-            }
-        ],
-        "closeFavoriteStore": [
-            {
-                "store_idx": 1,
-                "store_name": "복사왕 김제본",
-                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
-                "store_location": "7번출구 200m",
-                "price_color_double": 50,
-                "price_color_single": 30,
-                "price_gray_double": 40,
-                "price_gray_single": 50,
-                "store_x_location": 37.494916,
-                "store_y_location": 126.958349,
-                "store_favorite": 1,
-                "store_open": 0
-            }
-        ],
-        "closeStore": [
-            {
-                "store_idx": 5,
-                "store_name": "제본왕 김제본",
-                "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
-                "store_location": "7번출구 200m",
-                "price_color_double": 50,
-                "price_color_single": 30,
-                "price_gray_double": 40,
-                "price_gray_single": 50,
-                "store_x_location": 37.494916,
-                "store_y_location": 126.958349,
-                "store_favorite": 0,
-                "store_open": 0
-            }
-        ]
-    }
+    "data": [
+        {
+            "store_idx": 6,
+            "store_name": "더숲",
+            "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+            "store_location": "숭실대입구역 4번 출구에서 200m",
+            "price_color_double": 300,
+            "price_color_single": 300,
+            "price_gray_double": 50,
+            "price_gray_single": 50,
+            "store_x_location": 37.49602,
+            "store_y_location": 126.958125,
+            "store_favorite": 1,
+            "store_open": 0
+        },
+        {
+            "store_idx": 4,
+            "store_name": "진흥 인쇄랜드",
+            "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+            "store_location": "숭실대입구역 4번 출구에서 92m",
+            "price_color_double": 200,
+            "price_color_single": 200,
+            "price_gray_double": 50,
+            "price_gray_single": 50,
+            "store_x_location": 37.495293,
+            "store_y_location": 126.955297,
+            "store_favorite": 1,
+            "store_open": 0
+        },
+        {
+            "store_idx": 3,
+            "store_name": "숭실복사",
+            "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+            "store_location": "숭실대입구역 4번 출구에서 432m",
+            "price_color_double": 300,
+            "price_color_single": 300,
+            "price_gray_double": 50,
+            "price_gray_single": 50,
+            "store_x_location": 37.494812,
+            "store_y_location": 126.959138,
+            "store_favorite": 1,
+            "store_open": 0
+        },
+        {
+            "store_idx": 1,
+            "store_name": "복사왕 김제본",
+            "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+            "store_location": "숭실대입구역 4번 출구에서 369m",
+            "price_color_double": 40,
+            "price_color_single": 40,
+            "price_gray_double": 40,
+            "price_gray_single": 40,
+            "store_x_location": 37.494916,
+            "store_y_location": 126.958349,
+            "store_favorite": 1,
+            "store_open": 0
+        },
+        {
+            "store_idx": 2,
+            "store_name": "혜성복사",
+            "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+            "store_location": "숭실대입구역 4번 출구에서 328m",
+            "price_color_double": 50,
+            "price_color_single": 50,
+            "price_gray_double": 50,
+            "price_gray_single": 50,
+            "store_x_location": 37.49497,
+            "store_y_location": 126.957842,
+            "store_favorite": 0,
+            "store_open": 0
+        },
+        {
+            "store_idx": 5,
+            "store_name": "현대문화사",
+            "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/1594054927002.png",
+            "store_location": "숭실대입구역 4번 출구에서 190m",
+            "price_color_double": 200,
+            "price_color_single": 200,
+            "price_gray_double": 100,
+            "price_gray_single": 100,
+            "store_x_location": 37.495198,
+            "store_y_location": 126.956396,
+            "store_favorite": 0,
+            "store_open": 0
+        }
+    ]
 }
 ```
 #### 실패
