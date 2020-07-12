@@ -93,7 +93,6 @@
     "success": true,
     "message": "주문 탭 매장 선택 리스트 성공",
     "data": {
-        "favorite_store": [],
         "store_all": [
             {
                 "store_idx": 1,
