@@ -39,7 +39,9 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
 
   | 변수명                 | 설명          | 타입   | 비고 |
   | ---------------------- | ------------- | ------ | ---- |
-  | file_name              | 파일명        | Int    |      |
+  | file_name              | 파일명        | String|      |
+  | file_extension         | 파일 확장자   | String|      |
+  | file_price             | 파일 가격    | Int    |      |
   | file_color             | 컬러 여부     | String |      |
   | file_range_start       | 범위(시작)    | Int    |      |
   | file_range_end         | 범위(끝)      | Int    |      |
@@ -64,7 +66,9 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
         "order_comment" : "스테이플러 찍어주세요",
         "order_file_list" : [
         	{
-                "file_name" : "데이터분석 강의노트.PDF",
+                "file_name" : "데이터분석 강의노트",
+                "file_extension" : "PDF",
+                "file_price" : 250,
             	"file_color" : "컬러",
                 "file_range_start" : 0,
                 "file_range_end" : 0,
@@ -74,7 +78,9 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
                 "file_copy_number" : 1
             },
             {
-                "file_name" : "부스터최고야.PDF",
+                "file_name" : "부스터최고야",
+                "file_extension" : "png",
+                "file_price" : 320,
             	"file_color" : "흑백",
                 "file_range_start" : 3,
                 "file_range_end" : 4,
