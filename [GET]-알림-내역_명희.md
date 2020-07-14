@@ -2,7 +2,7 @@
 
 | 메소드 | 경로           |
 | ------ | -------------- |
-| GET    | /mypage/notice |
+| GET    | /mypage/notice/history |
 
 ### 해당 View
 
