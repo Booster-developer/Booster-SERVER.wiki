@@ -34,6 +34,8 @@
 | price_gray_single | 흑백 단면 가격   | Int |      |
 | store_favorite | 매장 즐겨찾기 유무   | Boolean | 0: 일반 매장, 1: 즐겨찾는 매장      |
 | univ_line | 대학교 지하철 호선  | Int |      |
+| store_x_location | 매장 x좌표   | Double |      |
+| store_y_location | 매장 y좌표   | Double |      |
 
 
 #### 성공 
@@ -42,21 +44,23 @@
 {
     "status": 200,
     "success": true,
-    "message": "매장 상세 페이지 가져오기 성공",
+    "message": "매장 상세 페이 가져오기 성공",
     "data": {
-        "store_image": "ndcklsmlcmsldmclsmlvfv.jpg",
+        "store_image": "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/KakaoTalk_Photo_2020-07-13-04-28-30.png",
         "store_name": "복사왕 김제본",
-        "store_address": "서울시 동작구",
-        "store_location": "7번출구 200m",
-        "store_time_weekdays": "08:00-22:00",
-        "store_time_saturday": "토요일 휴무",
-        "store_time_sunday": "08:00~20:00",
-        "store_phone_number": "02-123-4566",
-        "price_color_double": 50,
-        "price_color_single": 30,
+        "store_address": "서울 동작구 사당로 36",
+        "store_location": "숭실대입구역 4번 출구에서 369m",
+        "store_time_weekdays": "08:30~20:00",
+        "store_time_saturday": "10:00~18:00",
+        "store_time_sunday": "휴무",
+        "store_phone_number": "02-823-3578",
+        "price_color_double": 40,
+        "price_color_single": 40,
         "price_gray_double": 40,
-        "price_gray_single": 50,
+        "price_gray_single": 40,
         "univ_line": 7,
+        "store_x_location": 37.494916,
+        "store_y_location": 126.958349,
         "store_favorite": 1
     }
 }
