@@ -5,6 +5,7 @@
 | POST   | /users/signin |
 
 ### 해당 View
+
 <img src="https://user-images.githubusercontent.com/39720852/86835453-191c2d00-c0d7-11ea-9625-6752d031b5ea.png" width = "30%" >
 
 ### 요청 값 설명
@@ -29,6 +30,11 @@
 
 ### 응답 바디
 
+| 변수명         | 설명          | 타입   | 비고 |
+| -------------- | ------------- | ------ | ---- |
+| university_idx | 대학교 인덱스 | Int    |      |
+| accessToken    | 유효 토큰     | String |      |
+
 #### 성공
 
 ```json
@@ -37,6 +43,7 @@
     "success": true,
     "message": "로그인 성공",
     "data": {
+        "university_idx": 1,
         "accessToken": "dalkdsjfoivzclkzvjnsadfkjqlijqiuweroiuweqjrlkqewn,mnxcv,ncxzljksdfiwqn"
     }
 }
