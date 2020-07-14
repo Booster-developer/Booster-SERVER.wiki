@@ -5,7 +5,8 @@
 | GET    | /mypage/notice |
 
 ### 해당 View
-<img src="https://user-images.githubusercontent.com/39720852/86840355-92b71980-c0dd-11ea-91c3-c7b6768bada0.PNG" width = "30%">
+
+<img src="https://user-images.githubusercontent.com/39720852/87476796-f43d3200-c661-11ea-8872-d732277ff476.png" width = "30%">
 
 ### 요청 헤더
 
@@ -17,10 +18,11 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 
 ### 응답 바디
 
-| 변수명        | 설명      | 타입   | 비고 |
-| ------------- | --------- | ------ | ---- |
-| notice_idx | 주문 번호 | Int    |      |
-| notice_time   | 알림 일시 | String |      |
+| 변수명         | 설명           | 타입    | 비고              |
+| -------------- | -------------- | ------- | ----------------- |
+| notice_confirm | 알림 확인 여부 | Boolean | 0: 확인, 1:미확인 |
+| notice_idx     | 주문 번호      | Int     |                   |
+| notice_time    | 알림 일시      | String  |                   |
 
 #### 성공
 
@@ -31,14 +33,17 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
     "message": "알림 내역 조회 성공",
     "data" : [
         {
+            "notice_confirm": 1,
         	"notice_idx" : 41,
         	"notice_time" : "2020.05.28 16:57" 
         },
         {
+            "notice_confirm": 0,
         	"notice_idx" : 32,
         	"notice_time" : "2020.05.13 14:33" 
         },
         {
+            "notice_confirm": 1,
          	"notice_idx" : 17,
         	"notice_time" : "2020.05.09 16:29" 
         },
