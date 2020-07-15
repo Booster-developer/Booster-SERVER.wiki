@@ -37,6 +37,7 @@ BASE URL : `52.79.218.88:3000`
 
 * 마이페이지
   * [[GET] 내 프로필 정보 조회 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%82%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C__%EB%AA%85%ED%9D%AC)
+  * [[POST] 비밀번호 확인 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPOST%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%ED%99%95%EC%9D%B8_%EB%AA%85%ED%9D%AC)
   * [[PUT] 프로필 수정 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95_%EB%AA%85%ED%9D%AC)
   * [[GET] 나의 엔진 사용 내역 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EC%97%94%EC%A7%84-%EC%82%AC%EC%9A%A9-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC)
   * [[GET] 알림 내역 - 명희](https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EC%95%8C%EB%A6%BC-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC)
