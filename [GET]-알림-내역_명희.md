@@ -1,7 +1,7 @@
 ## 알림 내역
 
-| 메소드 | 경로           |
-| ------ | -------------- |
+| 메소드 | 경로                   |
+| ------ | ---------------------- |
 | GET    | /mypage/notice/history |
 
 ### 해당 View
@@ -23,6 +23,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 | notice_confirm | 알림 확인 여부 | Boolean | 0: 확인, 1:미확인 |
 | notice_idx     | 주문 번호      | Int     |                   |
 | notice_time    | 알림 일시      | String  |                   |
+| store_name     | 매장 이름      | String  |                   |
 
 #### 성공
 
@@ -34,18 +35,21 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
     "data" : [
         {
             "notice_confirm": 1,
-        	"notice_idx" : 41,
-        	"notice_time" : "2020.05.28 16:57" 
+            "notice_idx" : 41,
+            "notice_time" : "2020.05.28 16:57",
+            "store_name": "서버천재 천명희"
         },
         {
             "notice_confirm": 0,
-        	"notice_idx" : 32,
-        	"notice_time" : "2020.05.13 14:33" 
+            "notice_idx" : 32,
+            "notice_time" : "2020.05.13 14:33",
+            "store_name": "사랑해 부스터"
         },
         {
             "notice_confirm": 1,
-         	"notice_idx" : 17,
-        	"notice_time" : "2020.05.09 16:29" 
+            "notice_idx" : 17,
+            "notice_time" : "2020.05.09 16:29",
+            "store_name": "김미정 만세"
         },
     ]
 }
@@ -72,3 +76,4 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 ```
 
 ------
+
