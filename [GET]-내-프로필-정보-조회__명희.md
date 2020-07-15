@@ -1,8 +1,8 @@
-## 현재 내 엔진 조회
+## 내 프로필 정보 조회
 
 | 메소드 | 경로                 |
 | ------ | -------------------- |
-| GET    | /mypage/engine/point |
+| GET    | /mypage/profile/list |
 
 ### 해당 View
 
@@ -18,9 +18,12 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 ### 응답 바디
 
-| 변수명     | 설명         | 타입 | 비고 |
-| ---------- | ------------ | ---- | ---- |
-| user_point | 현재 내 엔진 | Int  |      |
+| 변수명     | 설명                 | 타입   | 비고 |
+| ---------- | -------------------- | ------ | ---- |
+| user_name  | user의 이름          |        |      |
+| univ_idx   | user의 대학교 인덱스 | Int    |      |
+| user_id    | user의 아이디        | String |      |
+| user_point | user의 현재 엔진     | Int    |      |
 
 #### 성공
 
@@ -28,8 +31,11 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 {
     "status": 200,
     "success": true,
-    "message": "현재 내 엔진 가져오기 성공",
+    "message": "내 프로필 가져오기 성공",
     "data": {
+        "user_name": "부릉이",
+        "univ_idx": 1,
+        "user_id": "booster",
         "user_point": 4400
     }
 }
@@ -56,4 +62,3 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```
 
 ------
-
