@@ -5,6 +5,7 @@
 | GET    | /home/orders |
 
 ### 해당 View
+
 <img src="https://user-images.githubusercontent.com/39720852/86837608-1969f780-c0da-11ea-85eb-0a610d6b5869.PNG" width = "30%">
 
 ### 요청 헤더
@@ -17,10 +18,10 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
 
 ### 응답 바디
 
-| 변수명     | 설명                | 타입     | 비고                                        |
-| ---------- | ------------------- | -------- | ------------------------------------------- |
-| home_state | 홈 상태             | Int      | 0:대기하기 상태, 1: 접수, 2:인쇄중, 3:인쇄완료, 4:픽업완료 |
-| summary    | 주문 현황 요약 정보 | IntArray | [접수,진행,완료] 순서                       |
+| 변수명     | 설명        | 타입   | 비고                                                       |
+| ---------- | ----------- | ------ | ---------------------------------------------------------- |
+| home_state | 홈 상태     | Int    | 0:대기하기 상태, 1: 접수, 2:인쇄중, 3:인쇄완료, 4:픽업완료 |
+| user_name  | user의 이름 | String |                                                            |
 
 #### 성공
 
@@ -31,11 +32,7 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
     "message": "주문 현황 요약 정보 가져오기 성공",
     "data" : {
         "home_state" : 3,
-        "summary" : [
-            3,
-            0,
-            2
-        ]
+        "user_name" : "부릉이"
     }
 }
 ```
