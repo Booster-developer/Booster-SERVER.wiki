@@ -65,11 +65,11 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MSwiaWF0IjoxNTk0MD
      	"order_state" : 2,
         "order_time" : "2020.07.18 07:32",
         "order_price" : 2100,
-        "order_comment" : "스테이플러 찍어주세요",
+        "order_comment" : "소장님 사진 찍어주세요",
         "order_file_list" : [
         	{
                 "file_thumbnail_path" : "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/KakaoTalk_Photo_2020-07-13-04-23-01.png",
-                "file_name" : "데이터분석 강의노트",
+                "file_name" : "베버 소장 분석 강의노트",
                 "file_extension" : "PDF",
                 "file_price" : 250,
             	"file_color" : "컬러",
@@ -82,7 +82,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MSwiaWF0IjoxNTk0MD
             },
             {
                 "file_thumbnail_path" : "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/KakaoTalk_Photo_2020-07-13-04-23-01.png",
-                "file_name" : "부스터최고야",
+                "file_name" : "부스터 최고야",
                 "file_extension" : "png",
                 "file_price" : 320,
             	"file_color" : "흑백",
