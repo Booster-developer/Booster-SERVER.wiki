@@ -5,7 +5,7 @@
 | PUT   |  /stores/:store_idx/favorite  | 
 
 ## 해당 View
-<img src="https://user-images.githubusercontent.com/39720852/87685027-e3093800-c7bd-11ea-987a-af6125c6d8f9.PNG" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87696354-a6dcd400-c7cb-11ea-8292-90e07855faa5.PNG" width="30%">
 
 ### 요청 헤더
 ```json
