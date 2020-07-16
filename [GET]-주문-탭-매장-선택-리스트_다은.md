@@ -5,7 +5,7 @@
 | GET   |  /stores/list   | 
 
 ## 해당 View
-<img src="https://user-images.githubusercontent.com/46866476/86888742-a7bf9700-c135-11ea-872f-4090ac9837b5.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87696634-0cc95b80-c7cc-11ea-9833-4f5c5601ce40.png" width="30%">
 
 ### 요청 헤더
 ```json
