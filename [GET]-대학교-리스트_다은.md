@@ -5,7 +5,7 @@
 | GET   |  /stores/university  | 
 
 ## 해당 View
-<img src="https://user-images.githubusercontent.com/46866476/86886851-9a54dd80-c132-11ea-8c9e-db49cbf3f38f.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87684251-01226880-c7bd-11ea-88b5-a6a579a4e91e.png" width="30%">
 
 ### 응답 바디
 | 변수명          | 설명        | 타입   | 비고 |
