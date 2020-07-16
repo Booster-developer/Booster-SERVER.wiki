@@ -5,6 +5,7 @@
 | POST   | /users/idcheck |
 
 ### 해당 View
+
 <img src="https://user-images.githubusercontent.com/39720852/86835077-94c9aa00-c0d6-11ea-8c4e-fe3975779d2e.png" width = "40%" >
 <img src="https://user-images.githubusercontent.com/39720852/86835070-92ffe680-c0d6-11ea-9808-d38b1841aa9e.png" width = "40%" >
 
@@ -39,13 +40,23 @@
 }
 ```
 
-#### 실패
+#### 실패 - 사용 불가 아이디
 
 ```json
 {
     "status": 400,
     "success": false,
     "message": "이미 사용 중인 ID 입니다."
+}
+```
+
+#### 실패 - 요청 바디 누락 
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다"
 }
 ```
 
