@@ -5,7 +5,7 @@
 | POST   |  /orders/:file_idx/options | 
 
 ## 해당 View
-<img src="https://user-images.githubusercontent.com/39720852/87694901-ba873b00-c7c9-11ea-99e0-0db3817df442.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87694965-d094fb80-c7c9-11ea-9287-b4dd2df1fd5f.png" width="30%">
 
 ### 요청 헤더
 ```json
