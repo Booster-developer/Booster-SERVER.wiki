@@ -56,6 +56,16 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 }
 ```
 
+#### 실패 - 요청 바디 누락 
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다"
+}
+```
+
 #### 실패 - 유효하지 않은 token일 경우
 
 ```json
