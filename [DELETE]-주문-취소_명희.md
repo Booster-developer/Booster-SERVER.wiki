@@ -46,16 +46,6 @@ token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
 }
 ```
 
-#### 실패 - 잘못된 order_idx일 경우
-
-```json
-{
-    "status": 403,
-    "success": false,
-    "message": "잘못된 order_idx 입니다."
-}
-```
-
 #### INTERNAL SERVER ERROR
 
 ```json
