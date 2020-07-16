@@ -11,7 +11,7 @@
 ### 요청 헤더
 
 ```json
-token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EC%97%94%EC%A7%84-%EC%82%AC%EC%9A%A9-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC"
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MSwiaWF0IjoxNTk0MDI1NzE2LCJleHAiOjE1OTc2MjU3MTYsImlzcyI6IkJvb3N0ZXIifQ.FtWfnt4rlyYH9ZV3TyOjLZXOkeR7ya96afmA0zJqTI8"
 ```
 
 
@@ -38,18 +38,19 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
 
 - order_file_list
 
-  | 변수명           | 설명         | 타입   | 비고 |
-  | ---------------- | ------------ | ------ | ---- |
-  | file_name        | 파일명       | String |      |
-  | file_extension   | 파일 확장자  | String |      |
-  | file_price       | 파일 가격    | Int    |      |
-  | file_color       | 컬러 여부    | String |      |
-  | file_range_start | 범위(시작)   | Int    |      |
-  | file_range_end   | 범위(끝)     | Int    |      |
-  | file_sided_type  | 양/단면 여부 | String |      |
-  | file_direction   | 용지 방향    | String |      |
-  | file_collect     | 모아찍기     | Int    |      |
-  | file_copy_number | 부수         | Int    |      |
+  | 변수명              | 설명         | 타입   | 비고 |
+  | ------------------- | ------------ | ------ | ---- |
+  | file_thumbnail_path | 썸네일 경로  | String |      |
+  | file_name           | 파일명       | String |      |
+  | file_extension      | 파일 확장자  | String |      |
+  | file_price          | 파일 가격    | Int    |      |
+  | file_color          | 컬러 여부    | String |      |
+  | file_range_start    | 범위(시작)   | Int    |      |
+  | file_range_end      | 범위(끝)     | Int    |      |
+  | file_sided_type     | 양/단면 여부 | String |      |
+  | file_direction      | 용지 방향    | String |      |
+  | file_collect        | 모아찍기     | Int    |      |
+  | file_copy_number    | 부수         | Int    |      |
 
 #### 성공
 
@@ -67,6 +68,7 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
         "order_comment" : "스테이플러 찍어주세요",
         "order_file_list" : [
         	{
+                "file_thumbnail_path" : "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/KakaoTalk_Photo_2020-07-13-04-23-01.png",
                 "file_name" : "데이터분석 강의노트",
                 "file_extension" : "PDF",
                 "file_price" : 250,
@@ -79,6 +81,7 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
                 "file_copy_number" : 1
             },
             {
+                "file_thumbnail_path" : "https://danibucket0731.s3.ap-northeast-2.amazonaws.com/Booster/KakaoTalk_Photo_2020-07-13-04-23-01.png",
                 "file_name" : "부스터최고야",
                 "file_extension" : "png",
                 "file_price" : 320,
@@ -92,6 +95,16 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
             }
         ]    
     }
+}
+```
+
+#### 실패 - 주문 내역이 없는 경우
+
+```json
+{
+    "status": 403,
+    "success": false,
+    "message": "주문 내역이 없습니다"
 }
 ```
 
