@@ -4,7 +4,7 @@
 | ------ | ------ | 
 | POST   |  /orders/:order_idx/request |
 
-<img src="https://user-images.githubusercontent.com/46866476/86888671-88286e80-c135-11ea-8eeb-59f301fb3d72.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87696123-5feede80-c7cb-11ea-969d-ad53acc706a2.PNG" width="30%">
 
 ### 요청 헤더
 ```json
