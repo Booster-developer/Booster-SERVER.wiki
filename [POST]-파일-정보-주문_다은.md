@@ -23,8 +23,8 @@
 ### 요청 바디
 | 변수명          | 설명        | 타입   | 비고 |
 | ------------- | ----------- | ------ | ---- |
-| file  | 파일 |  String  |   form-data  |
-| thumbnail  | 이미지 파일 |  String  |   form-data  |
+| file  | 파일 |  form-data  |     |
+| thumbnail  | 이미지 파일 |  form-data |    |
 
 ### 응답 바디
 | 변수명          | 설명        | 타입   | 비고 |
