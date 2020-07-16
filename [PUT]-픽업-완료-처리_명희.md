@@ -10,7 +10,8 @@
 ### 요청 헤더
 
 ```json
-token : "ajdsfoqnernmqoeiroicvuzioadslkfjqenwrm"
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MSwiaWF0IjoxNTk0MDI1NzE2LCJleHAiOjE1OTc2MjU3MTYsImlzcyI6IkJvb3N0ZXIifQ.FtWfnt4rlyYH9ZV3TyOjLZXOkeR7ya96afmA0zJqTI8
+"
 ```
 
 
