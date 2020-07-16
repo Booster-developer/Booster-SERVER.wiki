@@ -5,8 +5,8 @@
 | DELETE | /orders/:file_idx |
 
 ## 해당 View
-<img src="https://user-images.githubusercontent.com/46866476/86889342-8d39ed80-c136-11ea-891e-3af6e3760c74.png" width="30%">
-<img src="https://user-images.githubusercontent.com/46866476/86889304-7eebd180-c136-11ea-896e-6a7aa5092ccf.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87696501-d7bd0900-c7cb-11ea-87b6-ba68103343a6.PNG" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87696533-e5728e80-c7cb-11ea-848e-47bb4e73c87e.png" width="30%">
 
 ### 요청 헤더
 
