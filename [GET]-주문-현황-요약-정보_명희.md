@@ -37,7 +37,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MSwiaWF0IjoxNTk0MD
 }
 ```
 
-#### 실패 - 주문 내역이 없는 경우
+#### 실패 - 주문 내역 없음
 
 ```json
 {
@@ -47,7 +47,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MSwiaWF0IjoxNTk0MD
 }
 ```
 
-#### 실패 - 유효하지 않은 token일 경우
+#### 실패 - 유효하지 않은 token
 
 ```json
 {
