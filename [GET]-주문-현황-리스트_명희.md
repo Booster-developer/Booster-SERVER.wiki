@@ -48,10 +48,10 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
         "booster_count" : 3,
         "order_list" : [
             {
-                "order_idx" : 121,
+                "order_idx" : 119,
                 "order_store_name" : "복사왕 김제본",
                 "order_time" : "2020.07.18 07:32",
-                "order_title" : "데이터 분석.pdf 외 2건",
+                "order_title" : "베버 소장 분석.pdf 외 2건",
                 "order_state" : 1
             },
             {
@@ -62,7 +62,7 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
                 "order_state" : 3
             },
             {
-                "order_idx" : 119,
+                "order_idx" : 121,
                 "order_store_name" : "숭실복사",
                 "order_time" : "2020.07.16 07:09",
                 "order_title" : "부스터사랑해.pdf 외 2건",
