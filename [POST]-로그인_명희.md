@@ -44,18 +44,38 @@
     "message": "로그인 성공",
     "data": {
         "university_idx": 1,
-        "accessToken": "dalkdsjfoivzclkzvjnsadfkjqlijqiuweroiuweqjrlkqewn,mnxcv,ncxzljksdfiwqn"
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0OTIxNzk2LCJleHAiOjE1OTg1MjE3OTYsImlzcyI6IkJvb3N0ZXIifQ.G5H3-wzANckU-Qswu8TmwsuMAKGZh_P6fiIEUARzd6o"
     }
 }
 ```
 
-#### 실패
+#### 실패 - 없는 ID
 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "잘못된 아이디 또는 비밀번호 입니다."
+    "message": "존재하지 않는 회원입니다."
+}
+```
+
+#### 실패 - 비밀번호 불일치
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "비밀번호가 맞지 않습니다."
+}
+```
+
+#### 실패 - 요청 바디 누락 
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다"
 }
 ```
 
