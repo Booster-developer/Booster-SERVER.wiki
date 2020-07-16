@@ -5,7 +5,7 @@
 | GET   |  /stores/:store_idx/detail   | 
 
 ## 해당 View
-<img src = https://user-images.githubusercontent.com/46866476/86886587-29adc100-c132-11ea-8448-0d419a69c6ee.png width="30%"/>
+<img src = "https://user-images.githubusercontent.com/39720852/87684372-244d1800-c7bd-11ea-9829-3c762d7eeb38.png" width="30%"/>
 
 ### 요청 헤더
 ```json
