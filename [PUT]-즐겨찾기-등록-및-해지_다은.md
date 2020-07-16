@@ -37,7 +37,15 @@
 }
 ```
 
+#### 실패 - 유효하지 않은 token
 
+```json
+{
+    "status": 403,
+    "success": false,
+    "message": "유효하지 않은 token 입니다."
+}
+```
 #### INTERNAL SERVER ERROR
 
 ```json
