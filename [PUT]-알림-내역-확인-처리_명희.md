@@ -6,7 +6,7 @@
 
 ### 해당 View
 
-<img src="https://user-images.githubusercontent.com/39720852/87476796-f43d3200-c661-11ea-8872-d732277ff476.png" width = "30%">
+<img src="https://user-images.githubusercontent.com/39720852/87697632-49e21d80-c7cd-11ea-996f-a2e737715924.PNG" width = "30%">
 
 ### 요청 헤더
 
