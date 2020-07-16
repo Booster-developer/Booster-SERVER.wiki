@@ -5,8 +5,8 @@
 | POST   |  /orders/:store_idx | 
 
 ## 해당 View
-<img src="https://user-images.githubusercontent.com/46866476/86887649-d76d9f80-c133-11ea-9a32-7e33f2ce67b9.png" width="30%">
-<img src="https://user-images.githubusercontent.com/46866476/87528088-02be3480-c6c8-11ea-8ded-f9470b75ffb2.png" width = "30%">
+<img src="https://user-images.githubusercontent.com/39720852/87694714-7ac05380-c7c9-11ea-8dda-f6d0f162360e.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87694741-84e25200-c7c9-11ea-9aaf-12bbdcaf668e.png" width = "30%">
 
 ### 요청 헤더
 ```json
