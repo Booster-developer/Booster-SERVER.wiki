@@ -5,7 +5,7 @@
 | GET   |  /orders/:order_idx/payment  | 
 
 ## 해당 View
-<img src="https://user-images.githubusercontent.com/46866476/86888465-2cf67c00-c135-11ea-95a5-39c2c08976eb.png" width="30%">
+<img src="https://user-images.githubusercontent.com/39720852/87695253-397c7380-c7ca-11ea-952c-fe00aafed209.png" width="30%">
 
 ### 요청 헤더
 ```json
