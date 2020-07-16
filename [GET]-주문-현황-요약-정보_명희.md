@@ -11,7 +11,7 @@
 ### 요청 헤더
 
 ```json
-token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EC%97%94%EC%A7%84-%EC%82%AC%EC%9A%A9-%EB%82%B4%EC%97%AD_%EB%AA%85%ED%9D%AC"
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MSwiaWF0IjoxNTk0MDI1NzE2LCJleHAiOjE1OTc2MjU3MTYsImlzcyI6IkJvb3N0ZXIifQ.FtWfnt4rlyYH9ZV3TyOjLZXOkeR7ya96afmA0zJqTI8"
 ```
 
 
@@ -34,6 +34,16 @@ token : "https://github.com/Booster-developer/Booster-SERVER/wiki/%5BGET%5D-%EB%
         "home_state" : 3,
         "user_name" : "부릉이"
     }
+}
+```
+
+#### 실패 - 주문 내역이 없는 경우
+
+```json
+{
+    "status": 403,
+    "success": false,
+    "message": "주문 내역이 없습니다"
 }
 ```
 
