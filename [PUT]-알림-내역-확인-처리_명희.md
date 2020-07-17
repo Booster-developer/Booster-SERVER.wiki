@@ -36,7 +36,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 }
 ```
 
-#### 실패 - 유효하지 않은 token일 경우
+#### 실패 - 유효하지 않은 token
 
 ```json
 {
