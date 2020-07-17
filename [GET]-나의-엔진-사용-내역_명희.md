@@ -1,10 +1,11 @@
 ## 엔진 사용 내역
 
-| 메소드 | 경로           |
-| ------ | -------------- |
+| 메소드 | 경로                   |
+| ------ | ---------------------- |
 | GET    | /mypage/engine/history |
 
 ### 해당 View
+
 <img src="https://user-images.githubusercontent.com/39720852/87593166-fd8fd280-c725-11ea-8f6c-60fc1f55fcee.png" width = "30%">
 
 ### 요청 헤더
@@ -24,12 +25,12 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 
 - engine_list
 
-  | 변수명            | 설명           | 타입    | 비고                  |
-  | ----------------- | -------------- | ------- | --------------------- |
-  | engine_sign       | 사용/충전 여부 | Boolean | 0: 사용(-), 1:충전(+) |
-  | engine_cost       | 사용/충전 엔진 금액 | Int     |                       |
-  | engine_time       | 사용 날짜      | String  |                       |
-  | engine_history | 내역   | String  |                       |
+  | 변수명         | 설명                | 타입    | 비고                  |
+  | -------------- | ------------------- | ------- | --------------------- |
+  | engine_sign    | 사용/충전 여부      | Boolean | 0: 사용(-), 1:충전(+) |
+  | engine_cost    | 사용/충전 엔진 금액 | Int     |                       |
+  | engine_time    | 사용 날짜           | String  |                       |
+  | engine_history | 내역                | String  |                       |
 
 #### 성공
 
@@ -64,7 +65,20 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 }
 ```
 
-#### 실패 - 유효하지 않은 token일 경우
+#### 실패 - 엔진 내역 없음
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "엔진 내역이 없습니다.",
+    "data": {
+        "user_point": 5000
+    }
+}
+```
+
+#### 실패 - 유효하지 않은 token
 
 ```json
 {
