@@ -55,6 +55,16 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 }
 ```
 
+#### 실패 - 알림 내역 없음
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "알림 내역이 없습니다."
+}
+```
+
 #### 실패 - 유효하지 않은 token일 경우
 
 ```json
@@ -76,4 +86,3 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
 ```
 
 ------
-
