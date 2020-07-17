@@ -73,7 +73,8 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6MiwiaWF0IjoxNTk0Mj
     "success": true,
     "message": "엔진 내역이 없습니다.",
     "data": {
-        "user_point": 5000
+        "engine_point": 5000,
+        "engine_list": []
     }
 }
 ```
